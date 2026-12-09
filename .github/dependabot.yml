@@ -4,6 +4,8 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
+    # Обычные version update PR выключены; security update PR обрабатываются отдельно.
+    open-pull-requests-limit: 0
     groups:
       # Separated so a risky third-party major cannot block ecosystem updates.
       quartz-ecosystem:
@@ -28,6 +30,8 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
+    # Обычные version update PR выключены; security update PR обрабатываются отдельно.
+    open-pull-requests-limit: 0
     groups:
       ci-dependencies:
         applies-to: "version-updates"
