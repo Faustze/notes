@@ -104,7 +104,7 @@
     "isomorphic-git": "^1.38.9",
     "lightningcss": "^1.33.0",
     "micromorph": "^0.4.5",
-    "minimatch": "^10.1.1",
+    "minimatch": "^11.0.10",
     "preact": "^10.29.7",
     "preact-render-to-string": "^6.6.5",
     "pretty-bytes": "^7.1.1",
